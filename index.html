@@ -1,11 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
+<html>
 <body>
-    <h1>deekshith<h1>
+
+<h2>JavaScript Array Example</h2>
+
+<script>
+// Creating arrays in different ways
+var colors = ["Red", "Blue", "Green"];            // literal
+var numbers = new Array(10, 20, 30, 40);          // constructor
+var names = [];                                   // empty + assign later
+names[0] = "John";
+names[1] = "Mary";
+
+document.write("Original Colors: " + colors + "<br>");
+
+// Manipulation
+colors.push("Yellow");    // add at end
+colors.pop();             // remove from end
+colors.unshift("Black");  // add at beginning
+colors.shift();           // remove from beginning
+
+document.write("After operations: " + colors + "<br>");
+
+// Slicing
+var fewColors = colors.slice(0,2);
+document.write("Sliced: " + fewColors + "<br>");
+
+// Sorting
+colors.sort();
+document.write("Sorted: " + colors);
+</script>
+
 </body>
 </html>
